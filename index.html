@@ -1,30 +1,71 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="style.css">
-  <title>Site oficial do ZylonkOS</title>
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Empresas Zylonk — Site oficial</title>
 </head>
-<body> 
-  <div class="ret">
-    <img class="logo" src="img/logo.png" alt="Logo do ZylonkOS">
-    <div class="conteudo">
-        <h2 class="main">Bem-vindo ao site oficial do ZylonkOS</h2>
-        <p class="main">Novidade: O ZylonkOS está disponível para testes!</p>
-        <button>
-          <a href="about.html">Sobre</a>
-        </button>
-        <button>
-          <a href="form.html">Teste o ZylonkOS</a>
-        </button>
-        <button>
-          <a href="contact.html">Entrar em contato</a>
-        </button>
-    </div>
-  </div> 
-    <h3>Prévia do ZylonkOS Alpha</h3>
-    <img class="test" src="img/test.png">
-    <p>*Ambiente controlado de testes</p>
+<body>
+    <header class="navbar">
+        <a class="brand" href="index.html">
+            <img src="img/logo.png" alt="Logo">
+            <span>Empresas Zylonk</span>
+        </a>
+
+        <nav>
+            <a href="about.html">Sobre</a>
+            <a href="form.html">Experimente</a>
+            <a href="contact.html">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>
+                Leve, Rápido e Seguro.
+            </h1>
+
+            <p>
+                Conheça o ZylonkOS. Um sistema operacional feito por brasileiros.
+            </p>
+
+            <div class="actions">
+                <a class="btn primary" href="form.html">
+                    Experimente o ZylonkOS
+                </a>
+
+                <a class="btn secondary" href="about.html">
+                    Conheça o projeto
+                </a>
+            </div>
+
+            <img class="preview"
+                 src="img/crystal.png"
+                 alt="Crystal">
+        </section>
+
+        <section class="features">
+            <article>
+                <h2>Arquitetura própria</h2>
+                <p>Desenvolvido para computadores menos potentes</p>
+            </article>
+
+            <article>
+                <h2>Design Crystal</h2>
+                <p>Uma identidade visual moderna e fluida.</p>
+            </article>
+
+            <article>
+                <h2>Tecnologia Saphire</h2>
+                <p>Uma API gráfica integrada ao ecossistema Zylonk.</p>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        © 2026 Empresas Zylonk
+    </footer>
 </body>
 </html>
